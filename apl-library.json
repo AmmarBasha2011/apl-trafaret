@@ -1,0 +1,20 @@
+{
+  "name": "trafaret",
+  "package": "trafaret",
+  "version": "1.0.0",
+  "title": "مكتبة trafaret — مكتبة trafaret للغة APL للغة APL",
+  "description": "مكتبة trafaret للغة APL. كلمات عربية للغة APL تلف حزمة trafaret.",
+  "entry": "trafaret_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "trafaret"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "trafaret"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-trafaret"
+}
